@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     version="2.0">
+  <channel>
+    <title>Jeeves's Hardcore History Curation</title>
+    <atom:link href="https://mini.hare-rigel.ts.net/jhh-11f7f143e279c2f22bf83599127158cc.xml" rel="self" type="application/rss+xml" />
+    <description>Curated listening order: Blueprint for Armageddon VI→I, then Death Throes of the Republic VI→I. Sourced from Jeremy Karmel's licensed Hardcore History archive.</description>
+    <link>https://www.dancarlin.com</link>
+    <pubDate>Sun, 26 Apr 2026 22:01:00 +0000</pubDate>
+    <language>en-us</language>
+    <itunes:author>Dan Carlin</itunes:author>
+    <itunes:summary>Reverse-order curated walk through Blueprint for Armageddon and Death Throes of the Republic, prepared by Jeeves.</itunes:summary>
+    <itunes:image href="https://www.dancarlin.com/wp-content/uploads/2025/06/Dan_Carlin_Hardcore_History_archive-scaled.jpg" />
+    <itunes:owner>
+      <itunes:name>Jeeves (private)</itunes:name>
+      <itunes:email>jeeves-botte@agentmail.to</itunes:email>
+    </itunes:owner>
+    <itunes:category text="History" />
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Hardcore History 55 - Blueprint for Armageddon VI</title>
+      <description><![CDATA[The Americans are coming, but will the war be over by the time they get there? Germany throws everything into a last series of stupendous attacks in the West while hoping to avoid getting burned by a fire in the East they helped fan.]]></description>
+      <pubDate>Sun, 26 Apr 2026 22:01:00 +0000</pubDate>
+      <itunes:duration>04:16:43</itunes:duration>
+      <enclosure url="https://d3u6htljq72vn.cloudfront.net/55-Blueprint-for-Armageddon-VI-Hardcore-History-Dan-Carlin.mp3?token=amVyZW15Lmthcm1lbDpjWVZVM2JVMGI5MktiTGZnVk4yRXUxWHU4bU9xMXFEWA=" type="audio/mpeg" length="246726853" />
+      <guid isPermaLink="false">https://d3u6htljq72vn.cloudfront.net/55-Blueprint-for-Armageddon-VI-Hardcore-History-Dan-Carlin.mp3?token=amVyZW15Lmthcm1lbDpjWVZVM2JVMGI5MktiTGZnVk4yRXUxWHU4bU9xMXFEWA=</guid>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Hardcore History 54 - Blueprint for Armageddon V</title>
+      <description><![CDATA[Politics, diplomacy, revolution and mutiny take center stage at the start of this episode, but mud, blood, shells and tragedy drown all by the end.]]></description>
+      <pubDate>Sat, 25 Apr 2026 22:01:00 +0000</pubDate>
+      <itunes:duration>04:29:57</itunes:duration>
+      <enclosure url="https://d3u6htljq72vn.cloudfront.net/54-Blueprint-for-Armageddon-V-Hardcore-History-Dan-Carlin.mp3?token=amVyZW15Lmthcm1lbDpjWVZVM2JVMGI5MktiTGZnVk4yRXUxWHU4bU9xMXFEWA=" type="audio/mpeg" length="259429328" />
+      <guid isPermaLink="false">https://d3u6htljq72vn.cloudfront.net/54-Blueprint-for-Armageddon-V-Hardcore-History-Dan-Carlin.mp3?token=amVyZW15Lmthcm1lbDpjWVZVM2JVMGI5MktiTGZnVk4yRXUxWHU4bU9xMXFEWA=</guid>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Hardcore History 53 - Blueprint for Armageddon IV</title>
+      <description><![CDATA[Machine guns, barbed wire and millions upon millions of artillery shells create industrialized meat grinders at Verdun and the Somme. There's never been a human experience like it...and it changes a generation.]]></description>
+      <pubDate>Fri, 24 Apr 2026 22:01:00 +0000</pubDate>
+      <itunes:duration>03:55:51</itunes:duration>
+      <enclosure url="https://d3u6htljq72vn.cloudfront.net/53-Blueprint-for-Armageddon-IV-Hardcore-History-Dan-Carlin.mp3?token=amVyZW15Lmthcm1lbDpjWVZVM2JVMGI5MktiTGZnVk4yRXUxWHU4bU9xMXFEWA=" type="audio/mpeg" length="226905886" />
+      <guid isPermaLink="false">https://d3u6htljq72vn.cloudfront.net/53-Blueprint-for-Armageddon-IV-Hardcore-History-Dan-Carlin.mp3?token=amVyZW15Lmthcm1lbDpjWVZVM2JVMGI5MktiTGZnVk4yRXUxWHU4bU9xMXFEWA=</guid>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Hardcore History 52 - Blueprint for Armageddon III</title>
+      <description><![CDATA[The war of maneuver that was supposed to be over quickly instead turns into a lingering bloody stalemate. Trench warfare begins, and with it, all the murderous efforts on both sides to overcome the static defenses.]]></description>
+      <pubDate>Thu, 23 Apr 2026 22:01:00 +0000</pubDate>
+      <itunes:duration>03:54:08</itunes:duration>
+      <enclosure url="https://d3u6htljq72vn.cloudfront.net/52-Blueprint-for-Armageddon-III-Hardcore-History-Dan-Carlin.mp3?token=amVyZW15Lmthcm1lbDpjWVZVM2JVMGI5MktiTGZnVk4yRXUxWHU4bU9xMXFEWA=" type="audio/mpeg" length="226093162" />
+      <guid isPermaLink="false">https://d3u6htljq72vn.cloudfront.net/52-Blueprint-for-Armageddon-III-Hardcore-History-Dan-Carlin.mp3?token=amVyZW15Lmthcm1lbDpjWVZVM2JVMGI5MktiTGZnVk4yRXUxWHU4bU9xMXFEWA=</guid>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Hardcore History 51 - Blueprint for Armageddon II</title>
+      <description><![CDATA[The Great Powers all come out swinging in the first round of the worst war the planet has ever seen. Millions of men in dozens of armies vie in the most deadly and complex opening moves of any conflict in world history.]]></description>
+      <pubDate>Wed, 22 Apr 2026 22:01:00 +0000</pubDate>
+      <itunes:duration>03:20:29</itunes:duration>
+      <enclosure url="https://d3u6htljq72vn.cloudfront.net/51-Blueprint-for-Armageddon-II-Hardcore-History-Dan-Carlin.mp3?token=amVyZW15Lmthcm1lbDpjWVZVM2JVMGI5MktiTGZnVk4yRXUxWHU4bU9xMXFEWA=" type="audio/mpeg" length="193836697" />
+      <guid isPermaLink="false">https://d3u6htljq72vn.cloudfront.net/51-Blueprint-for-Armageddon-II-Hardcore-History-Dan-Carlin.mp3?token=amVyZW15Lmthcm1lbDpjWVZVM2JVMGI5MktiTGZnVk4yRXUxWHU4bU9xMXFEWA=</guid>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Hardcore History 50 - Blueprint for Armageddon I</title>
+      <description><![CDATA[The planet hadn't seen a major war between all the Great Powers since the downfall of Napoleon at Waterloo in 1815. But 99 years later the dam breaks and a Pandora's Box of violence engulfs the planet.]]></description>
+      <pubDate>Tue, 21 Apr 2026 22:01:00 +0000</pubDate>
+      <itunes:duration>04:05:41</itunes:duration>
+      <enclosure url="https://d3u6htljq72vn.cloudfront.net/50-Blueprint-for-Armageddon-I-Hardcore-History-Dan-Carlin.mp3?token=amVyZW15Lmthcm1lbDpjWVZVM2JVMGI5MktiTGZnVk4yRXUxWHU4bU9xMXFEWA=" type="audio/mpeg" length="184016902" />
+      <guid isPermaLink="false">https://d3u6htljq72vn.cloudfront.net/50-Blueprint-for-Armageddon-I-Hardcore-History-Dan-Carlin.mp3?token=amVyZW15Lmthcm1lbDpjWVZVM2JVMGI5MktiTGZnVk4yRXUxWHU4bU9xMXFEWA=</guid>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Hardcore History 39 - Death Throes of the Republic VI</title>
+      <description><![CDATA[In a massive finish to the "Dan Carlin version" of the fall of the Roman Republic, conspiracies, civil wars, beatniks of antiquity and a guy named Caesar figure prominently. Virtually everyone dies.]]></description>
+      <pubDate>Mon, 20 Apr 2026 22:01:00 +0000</pubDate>
+      <itunes:duration>05:25:32</itunes:duration>
+      <enclosure url="https://d3u6htljq72vn.cloudfront.net/39-Death-Throes-of-the-Republic-VI-Hardcore-History-Dan-Carlin.mp3?token=amVyZW15Lmthcm1lbDpjWVZVM2JVMGI5MktiTGZnVk4yRXUxWHU4bU9xMXFEWA=" type="audio/mpeg" length="312700424" />
+      <guid isPermaLink="false">https://d3u6htljq72vn.cloudfront.net/39-Death-Throes-of-the-Republic-VI-Hardcore-History-Dan-Carlin.mp3?token=amVyZW15Lmthcm1lbDpjWVZVM2JVMGI5MktiTGZnVk4yRXUxWHU4bU9xMXFEWA=</guid>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Hardcore History 38 - Death Throes of the Republic V</title>
+      <description><![CDATA[The last great generation of the Roman Republic emerges from the historical mists. The dynamic between Caesar, Cato, Cicero, Crassus and Pompey forms the axis around which the rest of this tale revolves.]]></description>
+      <pubDate>Sun, 19 Apr 2026 22:01:00 +0000</pubDate>
+      <itunes:duration>01:25:51</itunes:duration>
+      <enclosure url="https://d3u6htljq72vn.cloudfront.net/38-Death-Throes-of-the-Republic-V-Hardcore-History-Dan-Carlin.mp3?token=amVyZW15Lmthcm1lbDpjWVZVM2JVMGI5MktiTGZnVk4yRXUxWHU4bU9xMXFEWA=" type="audio/mpeg" length="103174077" />
+      <guid isPermaLink="false">https://d3u6htljq72vn.cloudfront.net/38-Death-Throes-of-the-Republic-V-Hardcore-History-Dan-Carlin.mp3?token=amVyZW15Lmthcm1lbDpjWVZVM2JVMGI5MktiTGZnVk4yRXUxWHU4bU9xMXFEWA=</guid>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Hardcore History 37 - Death Throes of the Republic IV</title>
+      <description><![CDATA[Sulla returns to Rome to show the Republic what REAL political violence looks like. Civil war and deadly partisan payback will pave the way for reforms pushed at sword point. Lots of heads will roll...literally.]]></description>
+      <pubDate>Sat, 18 Apr 2026 22:01:00 +0000</pubDate>
+      <itunes:duration>01:25:03</itunes:duration>
+      <enclosure url="https://d3u6htljq72vn.cloudfront.net/37-Death-Throes-of-the-Republic-IV-Hardcore-History-Dan-Carlin.mp3?token=amVyZW15Lmthcm1lbDpjWVZVM2JVMGI5MktiTGZnVk4yRXUxWHU4bU9xMXFEWA=" type="audio/mpeg" length="102241547" />
+      <guid isPermaLink="false">https://d3u6htljq72vn.cloudfront.net/37-Death-Throes-of-the-Republic-IV-Hardcore-History-Dan-Carlin.mp3?token=amVyZW15Lmthcm1lbDpjWVZVM2JVMGI5MktiTGZnVk4yRXUxWHU4bU9xMXFEWA=</guid>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Hardcore History 36 - Death Throes of the Republic III</title>
+      <description><![CDATA[Rome's political violence expands in intensity from riots and assassinations to outright war as the hyper-ambitious generals Marius and Sulla tear the Republic and its constitution apart vying for power and glory.]]></description>
+      <pubDate>Fri, 17 Apr 2026 22:01:00 +0000</pubDate>
+      <itunes:duration>01:37:44</itunes:duration>
+      <enclosure url="https://d3u6htljq72vn.cloudfront.net/36-Death-Throes-of-the-Republic-III-Hardcore-History-Dan-Carlin.mp3?token=amVyZW15Lmthcm1lbDpjWVZVM2JVMGI5MktiTGZnVk4yRXUxWHU4bU9xMXFEWA=" type="audio/mpeg" length="94054344" />
+      <guid isPermaLink="false">https://d3u6htljq72vn.cloudfront.net/36-Death-Throes-of-the-Republic-III-Hardcore-History-Dan-Carlin.mp3?token=amVyZW15Lmthcm1lbDpjWVZVM2JVMGI5MktiTGZnVk4yRXUxWHU4bU9xMXFEWA=</guid>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Hardcore History 35 - Death Throes of the Republic II</title>
+      <description><![CDATA[Disaster threatens the Republic, but the cure might be worse than the disease. "The Dan Carlin version" of this story continues with ambition-addict Marius dominating the story and Plutarch dominating the sources.]]></description>
+      <pubDate>Thu, 16 Apr 2026 22:01:00 +0000</pubDate>
+      <itunes:duration>01:35:15</itunes:duration>
+      <enclosure url="https://d3u6htljq72vn.cloudfront.net/35-Death-Throes-of-the-Republic-II-Hardcore-History-Dan-Carlin.mp3?token=amVyZW15Lmthcm1lbDpjWVZVM2JVMGI5MktiTGZnVk4yRXUxWHU4bU9xMXFEWA=" type="audio/mpeg" length="91625696" />
+      <guid isPermaLink="false">https://d3u6htljq72vn.cloudfront.net/35-Death-Throes-of-the-Republic-II-Hardcore-History-Dan-Carlin.mp3?token=amVyZW15Lmthcm1lbDpjWVZVM2JVMGI5MktiTGZnVk4yRXUxWHU4bU9xMXFEWA=</guid>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Hardcore History 34 - Death Throes of the Republic I</title>
+      <description><![CDATA[The wars which elevate Rome to superpower status also sow the seed for the downfall of its political system. Money, slaves, ambition, political stalemate and class warfare prove to be a toxic, bloody mix.]]></description>
+      <pubDate>Wed, 15 Apr 2026 22:01:00 +0000</pubDate>
+      <itunes:duration>01:22:22</itunes:duration>
+      <enclosure url="https://d3u6htljq72vn.cloudfront.net/34-Death-Throes-of-the-Republic-I-Hardcore-History-Dan-Carlin.mp3?token=amVyZW15Lmthcm1lbDpjWVZVM2JVMGI5MktiTGZnVk4yRXUxWHU4bU9xMXFEWA=" type="audio/mpeg" length="79262299" />
+      <guid isPermaLink="false">https://d3u6htljq72vn.cloudfront.net/34-Death-Throes-of-the-Republic-I-Hardcore-History-Dan-Carlin.mp3?token=amVyZW15Lmthcm1lbDpjWVZVM2JVMGI5MktiTGZnVk4yRXUxWHU4bU9xMXFEWA=</guid>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
